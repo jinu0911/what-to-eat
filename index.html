@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>오늘 뭐먹지?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>오늘 뭐먹지? 🤔</h1>
+            <p>메뉴 고민은 이제 그만!</p>
+        </header>
+
+        <section class="category-section">
+            <button class="category-btn active" data-category="all">전체</button>
+            <button class="category-btn" data-category="korean">한식</button>
+            <button class="category-btn" data-category="chinese">중식</button>
+            <button class="category-btn" data-category="japanese">일식</button>
+            <button class="category-btn" data-category="western">양식</button>
+            <button class="category-btn" data-category="snack">분식/기타</button>
+        </section>
+
+        <main>
+            <div class="result-card">
+                <div id="result-emoji" class="emoji">🍽️</div>
+                <div id="result-name" class="menu-name">버튼을 눌러주세요!</div>
+            </div>
+            
+            <button id="recommend-btn" class="recommend-btn">메뉴 추천받기!</button>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
